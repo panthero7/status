@@ -12,6 +12,7 @@ status-website:
   cname: status.panthero7info.eu
   # baseUrl: /status
   logoUrl: https://panthero7info.eu/favicon.ico
+  favicon: https://panthero7info.eu/favicon.ico
   name: Uptime
   introTitle: "**panthero7info.eu** this is the uptime monitor and status page, powered entirely by GitHub."
   introMessage: Thank you for checking here, if there are any problems with the website it will be shown here.
