@@ -19,7 +19,7 @@ status-website:
   navbar:
     - title: Status
       href: /
-     - title: Home
+    - title: Home
       href: https://panthero7info.eu/
 
 # Upptime also supports notifications, assigning issues, and more
