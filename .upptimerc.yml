@@ -11,7 +11,7 @@ status-website:
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   cname: status.panthero7info.eu
   # baseUrl: /status
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
+  logoUrl: https://panthero7info.eu/favicon.ico
   name: Upptime
   introTitle: "**panthero7info.eu** this is the uptime monitor and status page, powered entirely by GitHub."
   introMessage: Thank you for checking here, if there are any problem with the website it will be shown here.
